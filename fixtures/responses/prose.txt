@@ -1,0 +1,1 @@
+Sure! Here is the extracted information: {"name":"Bob","age":42}
