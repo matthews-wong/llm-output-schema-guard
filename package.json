@@ -1,0 +1,21 @@
+{
+  "name": "llm-output-schema-guard",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Validate and repair LLM JSON output against schemas",
+  "main": "src/guard.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "exports": {
+    ".": "./src/guard.js",
+    "./provider": "./src/provider.js",
+    "./repair": "./src/repair.js",
+    "./detect": "./src/detect.js",
+    "./validate": "./src/validate.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT"
+}
